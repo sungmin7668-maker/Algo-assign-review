@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\vacation_prac_algo\\3rd_master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4113B0E7-D1B6-40BD-8136-0D8FCF728632}|3rd_master.vcxproj|C:\\vacation_prac_algo\\3rd_master\\3rd_master.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4113B0E7-D1B6-40BD-8136-0D8FCF728632}|3rd_master.vcxproj|solutionrelative:3rd_master.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 430,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "3rd_master.c",
+              "DocumentMoniker": "C:\\vacation_prac_algo\\3rd_master\\3rd_master.c",
+              "RelativeDocumentMoniker": "3rd_master.c",
+              "ToolTip": "C:\\vacation_prac_algo\\3rd_master\\3rd_master.c",
+              "RelativeToolTip": "3rd_master.c",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAEIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-01-07T02:39:22.506Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

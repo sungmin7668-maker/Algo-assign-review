@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\vacation_prac_algo\\3rd_myself\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7931987D-2B9B-434B-A0BD-AB6BEA240AD5}|3rd_myself.vcxproj|C:\\vacation_prac_algo\\3rd_myself\\3rd_myself.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7931987D-2B9B-434B-A0BD-AB6BEA240AD5}|3rd_myself.vcxproj|solutionrelative:3rd_myself.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 430,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "3rd_myself.c",
+              "DocumentMoniker": "C:\\vacation_prac_algo\\3rd_myself\\3rd_myself.c",
+              "RelativeDocumentMoniker": "3rd_myself.c",
+              "ToolTip": "C:\\vacation_prac_algo\\3rd_myself\\3rd_myself.c",
+              "RelativeToolTip": "3rd_myself.c",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAFQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-01-01T11:07:50.044Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
